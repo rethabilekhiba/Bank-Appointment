@@ -1,0 +1,73 @@
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.staticwebassets.endpoints.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.exe
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.deps.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.runtimeconfig.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.dll
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.pdb
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.csproj.AssemblyReference.cache
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.AssemblyInfoInputs.cache
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.AssemblyInfo.cs
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.csproj.CoreCompileInputs.cache
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\scopedcss\bundle\Gateway.Api.styles.css
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\swae.build.ex.cache
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway..CF3EF8A1.Up2Date
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.dll
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\refint\Gateway.Api.dll
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.pdb
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.genruntimeconfig.cache
+C:\Users\x458054\OneDrive - Old Mutual\Documents\Angular\Bank Appointment\backend\gateway\obj\Debug\net7.0\ref\Gateway.Api.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.staticwebassets.endpoints.json
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.exe
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.deps.json
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.runtimeconfig.json
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Gateway.Api.pdb
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.csproj.AssemblyReference.cache
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.AssemblyInfoInputs.cache
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.AssemblyInfo.cs
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.csproj.CoreCompileInputs.cache
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\scopedcss\bundle\Gateway.Api.styles.css
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\staticwebassets.build.json
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\staticwebassets.development.json
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\swae.build.ex.cache
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway..CF3EF8A1.Up2Date
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\refint\Gateway.Api.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.pdb
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\Gateway.Api.genruntimeconfig.cache
+C:\Work\Practice\Bank Appointment\backend\gateway\obj\Debug\net7.0\ref\Gateway.Api.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Work\Practice\Bank Appointment\backend\gateway\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
